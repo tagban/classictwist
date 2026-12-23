@@ -2,14 +2,15 @@
   // Hyperwake's screenshots: file, what the picture shows, and its caption.
   const shots = [
     ['title', 'The title screen: the Hyperwake logo beside a dark and gold ship flying past the glowing Orion Nebula', 'The title screen. Sky: the Orion Nebula, NASA, STScI, Caltech/IPAC'],
-    ['fight', 'A heavy yellow and white warship and two smaller ships trading fire near a planet', 'A warship joins the fight'],
-    ['black-hole', 'A small ship in front of a black hole with a glowing ring of bent light', 'Undertow, a black hole with a pull you can feel'],
-    ['wormhole', 'A ship flying down a swirling blue wormhole', 'Crossing the Needle to another galaxy'],
-    ['port', 'A ship landed on a red desert world beside a smelter, with the port’s menu open', 'In port on Oriel'],
-    ['undersea', 'A ship docked on a landing pad under a deep blue sea', 'Nadir, a port under the sea'],
-    ['creature', 'A glowing violet creature swimming through space near a planet', 'Some of what’s out there is alive'],
-    ['rift', 'A red beam held on a burning crack in space while ships fight round it', 'Sealing the Crimson Rift'],
-    ['map', 'A spiral star map with systems coloured by how safe they are', 'The star map fills in as you explore'],
+    ['earth', 'Earth split in two, its halves cracked and glowing with fire, as a small ship flies past', 'What’s left of Earth, in the Milky Way'],
+    ['hyperspace', 'A ship racing through streaks of light with raiders behind it', 'Chased through hyperspace'],
+    ['port', 'A ship landed beside a calm sea under pink palm trees, with the port’s menu open', 'In port on Sela'],
+    ['fighter', 'A small white fighter with its engines lit, a larger ship behind it', 'Launch a fighter from your own ship'],
+    ['black-hole', 'A small ship above a black hole with a glowing ring of bent light', 'Undertow, a black hole with a pull you can feel'],
+    ['comet', 'A comet with a long bright tail between a red planet and a grey moon', 'Halley’s Comet on its way through'],
+    ['war', 'Ships trading streams of fire across a dark red nebula', 'Caught in the middle of a war'],
+    ['galaxies', 'A map with two spiral galaxies joined by a curved line', 'Wormholes join one galaxy to the next'],
+    ['touch', 'The game on a phone, with fire buttons, a small map and gauges at the side for touch', 'Touch controls, in the Android test build'],
   ];
   const strip = document.querySelector('.strip');
   strip.innerHTML = shots.map(([f, alt, cap]) =>
