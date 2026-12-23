@@ -31,7 +31,9 @@ nav a:hover{text-decoration-color:var(--wire)}
 .hero>div,.game>div,.ships>div{display:grid;gap:18px}
 .hero>div p:not(.actions){font-size:clamp(18px,1.8vw,21px);color:var(--soft)}
 .hero>img{width:min(100%,520px);justify-self:center}
-.game h2 img{width:min(100%,560px)}
+.game h2{display:flex;align-items:center;gap:clamp(12px,1.6vw,24px);margin-left:-10px}
+.game h2 img:first-child{flex:0 1 210px;min-width:0;width:40%}
+.game h2 img:last-child{flex:0 1 360px;min-width:0;width:58%}
 
 .rise{position:relative}
 .rise section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:clamp(48px,7vw,100px) var(--gut)}
@@ -55,14 +57,22 @@ figcaption{margin-top:8px;font-size:15px}
   .car{position:sticky;top:44vh;height:96px;margin-inline:3px;border:4px solid var(--coral);background:linear-gradient(90deg,transparent calc(50% - 1px),#ff6b78 0 calc(50% + 1px),transparent 0),#ffd9a838}
 }
 
-.ships{position:relative;background:#040507;padding-bottom:clamp(24px,4vw,48px)}
+.ships{position:relative;background:linear-gradient(#040507,#0b0716 60%);padding-bottom:clamp(24px,4vw,48px)}
 .ships>img{width:100%;max-height:82vh;object-fit:cover;object-position:50% 45%}
 .ships>div{padding:clamp(24px,4vw,48px) var(--gut) 0}
 .ships .actions{margin-top:4px}
-.gallery{background:#040507;padding:0 0 clamp(48px,7vw,96px)}
+.ships h2{display:flex;align-items:center;gap:clamp(12px,2vw,28px);margin-left:-6px}
+.ships h2 img:first-child{width:clamp(84px,13vw,170px)}
+.ships h2 img:last-child{flex:0 1 560px}
+.ships .button:not(.quiet){background:#ffb35c;color:#1c1220}
+.ships .button:not(.quiet):hover{background:#ffc987}
+.ships .quiet,.gallery button{background:#4a2a44}
+.ships .quiet:hover,.gallery button:hover{background:#653a5c}
+.ships :focus-visible,.gallery :focus-visible{outline-color:#ffb35c}
+.gallery{background:linear-gradient(#0b0716,#1c0d2a 70%,#4a1d2c);padding:0 0 clamp(48px,7vw,96px)}
 .strip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);padding:8px var(--gut) 16px}
 .strip figure{flex:0 0 min(86vw,820px);scroll-snap-align:start}
-.strip figcaption{color:#d5dcef}
+.strip figcaption{color:#f3e6dc}
 .steps{display:flex;gap:12px;max-width:none;padding:8px var(--gut) 0}
 button{width:52px;height:48px;border:0;background:#2a3566;color:var(--ink);font:600 22px/1 Barlow,Arial,sans-serif;cursor:pointer}
 button:hover{background:#3a4785}
@@ -75,5 +85,7 @@ footer img{width:190px;margin-left:-6px}
   .hero{min-height:0}
   .rise section{grid-template-columns:minmax(0,1fr)}
   .rise figure{grid-column:1/-1}
+  .ships h2{flex-direction:column;align-items:flex-start}
+  .ships h2 img:last-child{flex:none;width:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

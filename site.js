@@ -1,6 +1,7 @@
 {
   // Hyperwake's screenshots: file, what the picture shows, and its caption.
   const shots = [
+    ['title', 'The title screen: the Hyperwake logo beside a dark and gold ship flying past the glowing Orion Nebula', 'The title screen. Sky: the Orion Nebula, NASA, STScI, Caltech/IPAC'],
     ['fight', 'A heavy yellow and white warship and two smaller ships trading fire near a planet', 'A warship joins the fight'],
     ['black-hole', 'A small ship in front of a black hole with a glowing ring of bent light', 'Undertow, a black hole with a pull you can feel'],
     ['wormhole', 'A ship flying down a swirling blue wormhole', 'Crossing the Needle to another galaxy'],
