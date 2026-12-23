@@ -1,0 +1,79 @@
+:root{color-scheme:dark;--navy:#0b1026;--ink:#f3f7ff;--soft:#b9c3e2;--wire:#3de8d0;--coral:#ff6b78;--gut:max(5vw,16px,calc((100vw - 1240px)/2))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--ink);font:400 17px/1.55 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Chakra Petch",Barlow,Arial,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}
+h2{font-size:clamp(36px,5vw,52px)}
+h3{font-size:clamp(28px,3.4vw,40px)}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--wire);outline-offset:3px}
+
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:12px var(--gut)}
+.home img{width:150px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration-color:transparent;text-underline-offset:5px}
+nav a:hover{text-decoration-color:var(--wire)}
+
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.button{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;background:var(--wire);color:#06231f;font-weight:600;text-decoration:none;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.button:hover{background:#7af3e1}
+.quiet{background:#2a3566;color:var(--ink)}
+.quiet:hover{background:#3a4785}
+.button:focus-visible{clip-path:none}
+.lead{font-size:clamp(19px,1.9vw,22px);line-height:1.45}
+.note{font-size:15px;color:var(--soft)}
+
+.hero,.game{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:clamp(24px,5vw,80px);padding:clamp(16px,3vw,40px) var(--gut) clamp(48px,7vw,96px)}
+.hero{min-height:min(640px,calc(100vh - 90px))}
+.hero>div,.game>div,.ships>div{display:grid;gap:18px}
+.hero>div p:not(.actions){font-size:clamp(18px,1.8vw,21px);color:var(--soft)}
+.hero>img{width:min(100%,520px);justify-self:center}
+.game h2 img{width:min(100%,560px)}
+
+.rise{position:relative}
+.rise section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:clamp(48px,7vw,100px) var(--gut)}
+.words{display:grid;gap:14px;grid-column:1/-1;margin-bottom:8px}
+.words p{font-size:clamp(18px,1.7vw,20px)}
+figure{margin:0}
+figure img{width:100%}
+.wide{grid-column:1/-1}
+.space figure:last-child{grid-column:1/-1}
+figcaption{margin-top:8px;font-size:15px}
+.space{background:linear-gradient(#0b1026,#0a1840 70%,#2c62ad)}
+.sky{background:linear-gradient(#69a9e6,#b8d6ec);color:#0c1c38}
+.earth{background:linear-gradient(#6b4a33,#3b2c25 45%,#1c1918)}
+
+.shaft{display:none}
+@media(min-width:1000px){
+  .rise section{padding-left:calc(var(--gut) + 116px)}
+  .shaft{display:block;position:absolute;z-index:1;top:0;bottom:0;left:var(--gut);width:68px;background:#4b515e;border-inline:5px solid #8d95a5}
+  .floors{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-around;align-items:stretch;text-align:center;font:600 20px/1 "Chakra Petch",Arial,sans-serif;color:#e6eaf3}
+  .floors span{border-top:3px solid #6c7382;padding-top:12px}
+  .car{position:sticky;top:44vh;height:96px;margin-inline:3px;border:4px solid var(--coral);background:linear-gradient(90deg,transparent calc(50% - 1px),#ff6b78 0 calc(50% + 1px),transparent 0),#ffd9a838}
+}
+
+.ships{position:relative;background:#040507;padding-bottom:clamp(24px,4vw,48px)}
+.ships>img{width:100%;max-height:82vh;object-fit:cover;object-position:50% 45%}
+.ships>div{padding:clamp(24px,4vw,48px) var(--gut) 0}
+.ships .actions{margin-top:4px}
+.gallery{background:#040507;padding:0 0 clamp(48px,7vw,96px)}
+.strip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);padding:8px var(--gut) 16px}
+.strip figure{flex:0 0 min(86vw,820px);scroll-snap-align:start}
+.strip figcaption{color:#d5dcef}
+.steps{display:flex;gap:12px;max-width:none;padding:8px var(--gut) 0}
+button{width:52px;height:48px;border:0;background:#2a3566;color:var(--ink);font:600 22px/1 Barlow,Arial,sans-serif;cursor:pointer}
+button:hover{background:#3a4785}
+
+footer{display:grid;gap:16px;padding:clamp(32px,5vw,64px) var(--gut);background:var(--navy);color:var(--soft)}
+footer img{width:190px;margin-left:-6px}
+@media(max-width:760px){
+  .hero,.game{grid-template-columns:minmax(0,1fr)}
+  .hero>img{order:-1;width:min(68vw,300px)}
+  .hero{min-height:0}
+  .rise section{grid-template-columns:minmax(0,1fr)}
+  .rise figure{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
